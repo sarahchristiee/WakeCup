@@ -4,7 +4,7 @@
 
 
 <p align="center">
-  <strong>☕ Um aplicativo de cafeteria moderno, fluido e intuitivo desenvolvido em Flutter.</strong>
+  <strong>Um aplicativo de cafeteria moderno, fluido e intuitivo desenvolvido em Flutter.</strong>
 </p>
 
 ---
